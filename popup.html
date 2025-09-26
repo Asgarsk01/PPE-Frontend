@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prompt Perfect Settings</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1 class="title">✨ Prompt Perfect</h1>
+            <p class="subtitle">Enhance your LLM prompts</p>
+        </header>
+        
+        <main class="main-content">
+            <div class="setting-group">
+                <label for="api-key" class="label">API Key (Optional)</label>
+                <input 
+                    type="password" 
+                    id="api-key" 
+                    class="input-field" 
+                    placeholder="Enter your API key for future features"
+                >
+                <p class="help-text">This will be used for advanced features in future updates.</p>
+            </div>
+            
+            <div class="setting-group">
+                <label for="enhancement-level" class="label">Enhancement Level</label>
+                <select id="enhancement-level" class="select-field">
+                    <option value="basic">Basic Enhancement</option>
+                    <option value="advanced">Advanced Enhancement</option>
+                    <option value="expert">Expert Enhancement</option>
+                </select>
+                <p class="help-text">Choose how much to enhance your prompts.</p>
+            </div>
+            
+            <div class="setting-group">
+                <label class="checkbox-label">
+                    <input type="checkbox" id="auto-enhance" class="checkbox">
+                    <span class="checkmark"></span>
+                    Auto-enhance on send
+                </label>
+                <p class="help-text">Automatically enhance prompts before sending.</p>
+            </div>
+        </main>
+        
+        <footer class="footer">
+            <button id="save-btn" class="save-button">
+                <span class="button-text">Save Settings</span>
+                <span class="button-icon">💾</span>
+            </button>
+            <div id="status-message" class="status-message"></div>
+        </footer>
+    </div>
+    
+    <script src="popup.js"></script>
+</body>
+</html>
